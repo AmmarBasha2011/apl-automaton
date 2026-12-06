@@ -1,0 +1,20 @@
+{
+  "name": "automaton",
+  "package": "automaton",
+  "version": "1.0.0",
+  "title": "مكتبة automaton — مكتبة automaton للغة APL للغة APL",
+  "description": "مكتبة automaton للغة APL. كلمات عربية للغة APL تلف حزمة automaton.",
+  "entry": "automaton_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "automaton"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "automaton"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-automaton"
+}
