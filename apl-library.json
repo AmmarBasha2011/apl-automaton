@@ -3,7 +3,7 @@
  "package": "automaton",
  "version": "1.0.0",
  "title": "مكتبة automaton للغة APL",
- "description": "مكتبة automaton للغة APL. كلمات عربية للغة APL تلف حزمة automaton.",
+ "description": "آلات حالات بأسماء عربية: تشغيلها خطوة بخطوة والتنقل بين حالاتها.",
  "entry": "automaton_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
